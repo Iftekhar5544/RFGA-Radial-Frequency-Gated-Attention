@@ -36,10 +36,10 @@ Each notebook includes training code, saved evaluation results and visualization
 
 | Dataset and notebook | Classes | Test images | Accuracy | Macro F1 |
 |---|---:|---:|---:|---:|
-| [NCT-CRC-HE-100K](code/NCT-CRC-HE-100K_custom_CNN_with_RFGA.ipynb) | 9 | 10,000 | 99.59% | 0.996 |
-| [LC25000](code/LC25000_custom_CNN_with_RFGA_v1.ipynb) | 5 | 2,500 | 99.16% | 0.992 |
-| [Kather-CRC-HE-5K](code/Kather-CRC-HE-5k_custom_CNN_with_RFGA_v3.ipynb) | 8 | 3,000 | 99.33% | 0.993 |
-| [SPIDER-thorax](code/SPIDER-thorax_custom_CNN_with_RFGA_v2.ipynb) | 14 | 7,831 | 97.50% | 0.974 |
+| [NCT-CRC-HE-100K](Code/NCT-CRC-HE-100K_custom_CNN_with_RFGA.ipynb) | 9 | 10,000 | 99.59% | 0.996 |
+| [LC25000](Code/LC25000_custom_CNN_with_RFGA_v1.ipynb) | 5 | 2,500 | 99.16% | 0.992 |
+| [Kather-CRC-HE-5K](Code/Kather-CRC-HE-5k_custom_CNN_with_RFGA_v3.ipynb) | 8 | 3,000 | 99.33% | 0.993 |
+| [SPIDER-thorax](Code/SPIDER-thorax_custom_CNN_with_RFGA_v2.ipynb) | 14 | 7,831 | 97.50% | 0.974 |
 
 **Interpreting the results.** The experiments used class-stratified image splits of 80% for training, 10% for validation and 10% for testing. The Kather notebook split a collection of 30,000 images without grouping by original patch. Related images may occur across sets. These scores describe patch-level performance and do not establish performance on independent patients or slides.
 

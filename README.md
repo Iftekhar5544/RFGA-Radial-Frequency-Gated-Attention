@@ -4,7 +4,6 @@
 
 Radial Frequency-Gated Attention (RFGA) is a lightweight spectral attention mechanism that integrates Fourier-based feature filtering, adaptive channel gating, and residual learning into convolutional neural networks. Its effectiveness is evaluated through PrismHX-Net across four histopathological image classification datasets.
 
-**Project date:** October 2025
 
 [How RFGA works](#how-rfga-works) · [Experiment notebooks](#experiment-notebooks) · [All figures](Images/)
 
@@ -59,3 +58,6 @@ python -m jupyterlab
 ## Explore the predictions
 
 The [attention maps](Images/fig_13_Attention_Map_with_RFGA.jpg) show how feature responses change across the three RFGA blocks. The [Grad-CAM examples](Images/fig_14_Grad-CAM_with_RFGA.jpg) highlight regions associated with individual predictions. The [figure collection](Images/) also includes training curves, confusion matrices, ROC curves and precision–recall curves.
+
+---
+**Project date:** October 2025
